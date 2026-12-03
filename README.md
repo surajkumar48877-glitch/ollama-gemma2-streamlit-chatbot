@@ -43,4 +43,5 @@ langchain
 langchain-community
 streamlit
 langchain-ollama
+langchain_text_splitters
 ```
