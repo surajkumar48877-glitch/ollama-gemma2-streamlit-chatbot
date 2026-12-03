@@ -1,0 +1,7 @@
+langchain
+langchain_community
+streamlist
+langchain-ollama
+langchain_text_splitters
+faiss-cpu
+langchain_huggingface
